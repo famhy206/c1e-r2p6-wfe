@@ -1,0 +1,11 @@
+name: pr-build
+on:
+  pull_request_target:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: which-version
+        run: echo "WFE_VERSION=base"
