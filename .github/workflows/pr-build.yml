@@ -1,6 +1,6 @@
 name: pr-build
 on:
-  pull_request_target:
+  pull_request:
 permissions:
   contents: read
 jobs:
@@ -8,4 +8,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: which-version
-        run: echo "WFE_VERSION=base"
+        run: echo "WFE_VERSION=pr-side"
