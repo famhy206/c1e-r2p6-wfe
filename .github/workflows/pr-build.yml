@@ -6,9 +6,6 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    environment: prd
     steps:
       - name: which-version
-        run: echo "WFE_VERSION=base"; echo "ENVSEC length=${#ENVSEC} sha256[:16]=$(printf %s "$ENVSEC" | sha256sum | cut -c1-16)"
-        env:
-          ENVSEC: ${{ secrets.ENVSEC }}
+        run: echo "WFE_VERSION=base"
